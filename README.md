@@ -1,124 +1,113 @@
-# Hi, I'm Vighnesh 👋
+<p align="center">
+  <a href="https://portfolio.svighnesh.tech/"><picture><source media="(max-width: 980px)" srcset="https://raw.githubusercontent.com/SVIGHNESH/SVIGHNESH/main/assets/skyline-small.webp"><img src="./assets/skyline.webp" width="100%" alt="Visit the portfolio of Vighnesh Shukla, a backend developer open to work"></picture></a>
+</p>
 
-📍 **India** | 🐧 **Arch + Hyprland, all day in the terminal** | 🎓 **B.Tech CSE, AKTU (2023 - present)**
+<p align="center">
+  <a href="https://portfolio.svighnesh.tech/vighnesh-shukla.pdf">Résumé</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/vighnesh0/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:vighneshshukla00@gmail.com">Email</a>
+</p>
 
-Backend developer and system administrator. I rebuild the tools I use from scratch, because reading about how Redis works and making `redis-cli` connect to a server you wrote yourself are two very different amounts of understanding.
+## Selected projects
 
-![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Kotlin](https://img.shields.io/badge/-Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/-Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/-Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![Linux](https://img.shields.io/badge/-Arch_Linux-1793D1?style=flat-square&logo=archlinux&logoColor=white)
+<p align="center">
+  <a href="https://github.com/SVIGHNESH/RedForge"><picture><source media="(max-width: 980px)" srcset="https://raw.githubusercontent.com/SVIGHNESH/SVIGHNESH/main/assets/redforge-small.webp"><img src="./assets/redforge.webp" width="31%" alt="RedForge, a Redis-compatible server written in Go"></picture></a>&nbsp;
+  <a href="https://github.com/SVIGHNESH/RealTimeChatApplication"><picture><source media="(max-width: 980px)" srcset="https://raw.githubusercontent.com/SVIGHNESH/SVIGHNESH/main/assets/sealed-small.webp"><img src="./assets/sealed.webp" width="31%" alt="Sealed, end-to-end encrypted chat with local message history"></picture></a>&nbsp;
+  <a href="https://github.com/SVIGHNESH/KIT"><picture><source media="(max-width: 980px)" srcset="https://raw.githubusercontent.com/SVIGHNESH/SVIGHNESH/main/assets/kit-small.webp"><img src="./assets/kit.webp" width="31%" alt="Kit, version control in Go with undo and redo"></picture></a>
+</p>
 
-## Start Here
+<details>
+<summary><strong>More projects</strong></summary>
 
-- 🟥 **[jedis](https://github.com/SVIGHNESH/jedis)** - Redis in Java; real `redis-cli` and `redis-benchmark` connect unmodified
-- 🌿 **[kit](https://github.com/SVIGHNESH/KIT)** - git in Go, with no staging area and an `undo` that never loses work
-- 🧱 **[tetris](https://github.com/SVIGHNESH/tetris)** - terminal Tetris in C++20 where the engine never links ncurses
-- 🔐 **[Sealed](https://github.com/SVIGHNESH/RealTimeChatApplication)** - end-to-end encrypted chat; the relay only ever sees ciphertext
-- 🥊 **[gamep2p](https://github.com/SVIGHNESH/p2p-game)** - 1v1 browser fighter over WebRTC with rollback netcode
-- 🚨 **[OpsCommander](https://github.com/SVIGHNESH/opscommander)** - seven agents that handle cloud incidents, with a human gate before anything risky
+### From scratch
 
-## Projects
+- [jedis](https://github.com/SVIGHNESH/jedis) - A Redis server in Java that works with `redis-cli` and `redis-benchmark`.
+- [tetris](https://github.com/SVIGHNESH/tetris) - Terminal Tetris with a C++20 engine that runs independently of ncurses.
+- [tetris-web](https://github.com/SVIGHNESH/tetris-web) - The same engine compiled to WebAssembly.
+- [pellet-rush](https://github.com/SVIGHNESH/pellet-rush) - A maze game with procedurally drawn graphics and synthesized sound.
+- [Billy8rds](https://github.com/SVIGHNESH/Billy8rds) - Offline 8-ball pool for Android with no external dependencies.
+- [p2p-fileshare](https://github.com/SVIGHNESH/p2p-fileshare) - Resumable file transfers over TLS between desktop and Android devices.
+- [merge-blocks](https://github.com/SVIGHNESH/merge-blocks) - A falling-block puzzle with a daily challenge.
+- [Stackpage](https://github.com/SVIGHNESH/Stackpage) - An Android app that turns images into PDFs without requesting any permissions.
 
+### Real-time and web
 
-### From Scratch
+- [gamep2p](https://github.com/SVIGHNESH/p2p-game) - A WebRTC fighting game with rollback netcode.
+- [StudioBoard](https://github.com/SVIGHNESH/StudioBoard) - A shared whiteboard with live cursors and collaborative undo.
+- [multiplayer-shooter](https://github.com/SVIGHNESH/multiplayer-shooter) - A 2D arena game with server-side physics.
+- [watch-party](https://github.com/SVIGHNESH/watch-party) - Synchronized video playback with HLS and WebSockets.
+- [The Java Dictionary](https://github.com/SVIGHNESH/java-dictionary) - A 3D graph of JVM concepts linked through Markdown.
+- [oss-contribution-finder](https://github.com/SVIGHNESH/oss-contribution-finder) - Find GitHub issues by language, clarity and repository health.
+- [MacQuiz v2](https://github.com/SVIGHNESH/MacQuizV2) - A quiz platform built as a modular monolith in Go.
+- [ClimbLab](https://github.com/SVIGHNESH/RoboTank) - A browser simulation of a tracked rover climbing stairs.
+- [train-tracker](https://github.com/SVIGHNESH/train-tracker) - Live train status, delays and platforms in an Expo app.
+- [KANBANI](https://github.com/SVIGHNESH/KANBANI) - An offline Kanban board built with Tauri, Rust and SQLite.
+- [JOLT // 88](https://github.com/SVIGHNESH/Jolt-Refurbished) - A notebook built with Next.js, Postgres and Drizzle.
+- [Signal](https://github.com/SVIGHNESH/SkillMAtcher) - Compare a résumé to a job description and plan what to learn.
 
-No engine, no framework, and as close to no dependencies as the language allows.
+### Agents and AI
 
-- 🟥 **[jedis](https://github.com/SVIGHNESH/jedis)** - Redis-compatible key-value store: hand-built RESP parser, single-threaded event loop, active expiry. JUnit is the only library
-- 🌿 **[kit](https://github.com/SVIGHNESH/KIT)** - version control that keeps what git got right and drops what it got wrong; every history change is journaled
-- 🧱 **[tetris](https://github.com/SVIGHNESH/tetris)** - `tetris_core` is testable without a TTY; ncurses UI is an optional build flag
-- 🌐 **[tetris-web](https://github.com/SVIGHNESH/tetris-web)** - the same C++ engine compiled to WebAssembly for the browser
-- 👾 **[pellet-rush](https://github.com/SVIGHNESH/pellet-rush)** - neon maze-chase game; everything drawn procedurally on a canvas, every sound a shaped oscillator
-- 🎱 **[Billy8rds](https://github.com/SVIGHNESH/Billy8rds)** - offline 8-ball pool for Android with zero dependencies, not even AndroidX; adaptive substepping so fast shots never tunnel
-- 📡 **[p2p-fileshare](https://github.com/SVIGHNESH/p2p-fileshare)** - serverless file transfer: UDP multicast discovery, TLS 1.3, resumable multi-peer downloads, one core behind JavaFX and Android
-- 🔢 **[merge-blocks](https://github.com/SVIGHNESH/merge-blocks)** - falling-block merge puzzle where tetrominoes carry powers of two; offline, date-seeded daily challenge
-- 📄 **[Stackpage](https://github.com/SVIGHNESH/Stackpage)** - Android images-to-PDF that declares no permissions at all, so "nothing is uploaded" is structural
+- [OpsCommander](https://github.com/SVIGHNESH/opscommander) - Seven agents handle simulated cloud incidents with human approval for risky actions.
+- [CloudGuard](https://github.com/SVIGHNESH/CloudGuard) - An AWS security auditor that asks for approval before applying fixes.
+- [Recoup](https://github.com/SVIGHNESH/recoup) - A UPI payment recovery agent that turns Hinglish replies into retry dates.
+- [Khanij Sahayak](https://github.com/SVIGHNESH/KHANIJ-SAHAYAK) - Hindi and English document search with OCR and page citations.
+- [reddit-scraper](https://github.com/SVIGHNESH/reddit-scraper) - A GitHub Actions job that collects jobs, internships and memes every 15 minutes.
+- [Oryn](https://github.com/SVIGHNESH/Oryn) - A coding agent built with LangGraph.
+- [LangGraph_RAG_AGENT](https://github.com/SVIGHNESH/LangGraph_RAG_AGENT) - A document retrieval and generation pipeline.
+- [MultiFileRAGBot](https://github.com/SVIGHNESH/MulitFileRAGBOt), [RAGAgentChat](https://github.com/SVIGHNESH/RAGAgEnTChat) - Chatbots that answer questions across multiple documents.
+- [AI_Medical_Receptionist](https://github.com/SVIGHNESH/AI_Medical_Receptionist) - A voice receptionist for clinics.
+- [PSTAK](https://github.com/SVIGHNESH/PSTAK) - A collection of agent skills for editors that support `SKILL.md`.
 
-### Real-time & Web
+### Desktop and Linux
 
-Authoritative servers, WebSockets, and as little framework as each one can get away with.
+- [Pacman Sentry](https://github.com/SVIGHNESH/pacman-sentry) - An Omarchy widget for Arch updates, news and pending `.pacnew` files.
+- [Omanews](https://github.com/SVIGHNESH/omanews) - Hacker News in the Omarchy bar.
+- [Portboard](https://github.com/SVIGHNESH/omarchy-portboard) - See which process is listening on each local port.
+- [DORO](https://github.com/SVIGHNESH/DORO) - A Pomodoro timer in Go.
+- [Neutralise](https://github.com/SVIGHNESH/Neutralise) - A browser extension that hides YouTube Shorts.
+- [DrumCV](https://github.com/SVIGHNESH/DrumCV), [CameraPiano](https://github.com/SVIGHNESH/CameraPiano) - Play instruments with hand movements captured by a webcam.
+- [NIDS](https://github.com/SVIGHNESH/NIDS---Network-Intrusion-Detection-System) - Network intrusion detection in Python.
+- [Scripts](https://github.com/SVIGHNESH/Scripts), [tmux-config](https://github.com/SVIGHNESH/vighnesh-tmux-config), [Hyprland-Config](https://github.com/SVIGHNESH/Hyprland-Config) - My desktop scripts and dotfiles.
 
-- 🔐 **[Sealed](https://github.com/SVIGHNESH/RealTimeChatApplication)** - AES-256-GCM keys derived from the invite-link fragment, every envelope signed by a per-device ECDSA key, history kept in the browser
-- 🥊 **[gamep2p](https://github.com/SVIGHNESH/p2p-game)** - deterministic fixed-point sim, input prediction, snapshot ring, desync hashes, Playwright tests that play real online matches
-- 🎨 **[StudioBoard](https://github.com/SVIGHNESH/StudioBoard)** - collaborative whiteboard with live cursors and a global undo/redo stack shared across clients
-- 🔫 **[multiplayer-shooter](https://github.com/SVIGHNESH/multiplayer-shooter)** - 2D arena shooter; the server runs the physics tick, clients only send input. No framework, no build step
-- 🎬 **[watch-party](https://github.com/SVIGHNESH/watch-party)** - upload once, watch in sync with 20-50 friends; ffmpeg HLS ladder and a WebSocket hub per room
-- 📚 **[The Java Dictionary](https://github.com/SVIGHNESH/java-dictionary)** - the JVM's vocabulary as a 3D knowledge graph; the markdown links *are* the edges
-- 🔍 **[oss-contribution-finder](https://github.com/SVIGHNESH/oss-contribution-finder)** - GitHub issues you can realistically contribute to, ranked by language fit, clarity and repo health
-- 📝 **[MacQuiz v2](https://github.com/SVIGHNESH/MacQuizV2)** - role-based quiz platform as a Go modular monolith, built against a real SDD
-- 🤖 **[ClimbLab](https://github.com/SVIGHNESH/RoboTank)** - browser simulator for a stair-climbing tracked rover: parametric 3D model, rigid-body climb physics, headless climb test
-- 🚆 **[train-tracker](https://github.com/SVIGHNESH/train-tracker)** - "Where is my Train" style Expo app: live station-by-station status, delays, platforms
-- 🗂️ **[KANBANI](https://github.com/SVIGHNESH/KANBANI)** - offline-first desktop Kanban in Tauri and Rust over bundled SQLite; no accounts, no cloud
-- 📓 **[JOLT // 88](https://github.com/SVIGHNESH/Jolt-Refurbished)** - a loud little notebook app on Next.js, Postgres and Drizzle
-- 🎯 **[Signal](https://github.com/SVIGHNESH/SkillMAtcher)** - scores a resume against a job description, then writes a plan to close the gaps
+[All repositories ↗](https://github.com/SVIGHNESH?tab=repositories)
 
-### Agents & AI
+</details>
 
-LLM agents that do real operational work, with a human gate in front of anything risky.
+## About me
 
-- 🚨 **[OpsCommander](https://github.com/SVIGHNESH/opscommander)** - detect, diagnose, gate, remediate, report; every AWS service mocked, so zero credentials needed
-- 🛡️ **[CloudGuard](https://github.com/SVIGHNESH/CloudGuard)** - agentic AWS security auditor over IAM, S3, EC2, Lambda; remediates through SSM after approval
-- 💸 **[Recoup](https://github.com/SVIGHNESH/recoup)** - revenue recovery for failed UPI autopay mandates: Hinglish negotiation, promise-to-pay ledger, RBI-style compliance guard. Razorpay Buildathon
-- ⛏️ **[Khanij Sahayak](https://github.com/SVIGHNESH/KHANIJ-SAHAYAK)** - document intelligence for Coal India: OCR, hybrid retrieval with pgvector, cited Hindi/English answers. Smart India Hackathon 2026
-- 📰 **[reddit-scraper](https://github.com/SVIGHNESH/reddit-scraper)** - jobs, internships and memes every 15 minutes; Actions is the cron, the repo is the database, Pages is the frontend
-- 🧠 **[Oryn](https://github.com/SVIGHNESH/Oryn)** - a coding agent on LangGraph, written from an architecture doc down to the agent loop; the first one I took end to end
-- 📎 **[LangGraph_RAG_AGENT](https://github.com/SVIGHNESH/LangGraph_RAG_AGENT)** - agentic RAG pipeline on LangGraph
-- 💬 **[MultiFileRAGBot](https://github.com/SVIGHNESH/MulitFileRAGBOt)** / **[RAGAgentChat](https://github.com/SVIGHNESH/RAGAgEnTChat)** - RAG chatbots over multiple document sources
-- 🩺 **[AI_Medical_Receptionist](https://github.com/SVIGHNESH/AI_Medical_Receptionist)** - voice-driven receptionist for clinics
-- 🧰 **[PSTAK](https://github.com/SVIGHNESH/PSTAK)** - editor-agnostic port of the pstack skill collection; works with any agent that discovers `SKILL.md`
+I'm a backend developer and system administrator based in India.
+I wanted to know how Redis works, so I wrote [a server in Java](https://github.com/SVIGHNESH/jedis) that you can connect to with `redis-cli`.
 
-### Desktop, Omarchy & Linux
+I study computer science at Rakshpal Bahadur College of Engineering & Technology, where I lead the Software Development Cell.
+I'm learning about Linux internals and distributed systems.
+I also build [Omarchy plugins](https://omarchyplugins.com) for my Arch desktop and write about the JVM in [The Java Dictionary](https://github.com/SVIGHNESH/java-dictionary).
 
-- 📦 **[Pacman Sentry](https://github.com/SVIGHNESH/pacman-sentry)** - Omarchy bar widget: pending updates, risky packages flagged first, Arch news, forgotten `.pacnew` files
-- 🗞️ **[Omanews](https://github.com/SVIGHNESH/omanews)** - Hacker News as a triage surface in the bar, not a reader
-- 🔌 **[Portboard](https://github.com/SVIGHNESH/omarchy-portboard)** - overlay of every listening localhost port with its process and cwd; answers "which dev server is on 5173?"
-- 🍅 **[DORO](https://github.com/SVIGHNESH/DORO)** - Pomodoro timer in Go
-- 🚫 **[Neutralise](https://github.com/SVIGHNESH/Neutralise)** - browser extension that removes Shorts from YouTube
-- 🥁 **[DrumCV](https://github.com/SVIGHNESH/DrumCV)** / **[CameraPiano](https://github.com/SVIGHNESH/CameraPiano)** - play instruments through a webcam with computer vision
-- 🕵️ **[NIDS](https://github.com/SVIGHNESH/NIDS---Network-Intrusion-Detection-System)** - network intrusion detection in Python
-- ⚙️ **[Scripts](https://github.com/SVIGHNESH/Scripts)** / **[tmux-config](https://github.com/SVIGHNESH/vighnesh-tmux-config)** / **[Hyprland-Config](https://github.com/SVIGHNESH/Hyprland-Config)** - the dotfiles that make the machine mine
+<details>
+<summary><strong>Tools I use</strong></summary>
 
-## GitHub Activity
+- Languages - Java, Go, TypeScript, Python, C++ and Kotlin
+- Backend - Spring Boot, FastAPI, Node.js, PostgreSQL and Redis
+- Systems - Arch Linux, Hyprland, Docker and AWS
 
-<!--
-  Stats cards use the salesp07 mirror because the official github-readme-stats
-  instance returns 503. If the mirror starts rate-limiting, deploy your own fork:
-  https://github.com/anuraghazra/github-readme-stats#deploy-on-your-own-vercel-instance
-  The snake is generated by .github/workflows/snake.yml into the `output` branch.
--->
+</details>
+
+<details>
+<summary><strong>GitHub activity</strong></summary>
+
+<!-- The contribution snake is published to the output branch by .github/workflows/snake.yml. -->
 
 <p>
-  <img src="https://github-readme-stats-salesp07.vercel.app/api?username=svighnesh&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=c9d1d9&include_all_commits=true" alt="GitHub stats" height="165">
-  <img src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=svighnesh&layout=compact&langs_count=8&hide=html,css,jupyter%20notebook&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=c9d1d9" alt="Most used languages" height="165">
+  <img src="https://github-readme-stats-salesp07.vercel.app/api?username=svighnesh&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0E0E1E&title_color=BCA2FF&icon_color=BCA2FF&text_color=D2D3E5&include_all_commits=true" alt="GitHub stats" width="58%">
+  <img src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=svighnesh&layout=compact&langs_count=8&hide=html,css,jupyter%20notebook&theme=tokyonight&hide_border=true&bg_color=0E0E1E&title_color=BCA2FF&text_color=D2D3E5" alt="Most used languages" width="38%">
 </p>
 
 ![Contribution graph](https://raw.githubusercontent.com/SVIGHNESH/SVIGHNESH/output/github-snake.svg)
 
-## What I'm Doing
+</details>
 
-- **Rebuilding infrastructure I depend on** - Redis, git, and whatever is next, to understand the layer below the one I work in
-- **Learning Linux internals and distributed systems** - and writing about the JVM along the way in [The Java Dictionary](https://github.com/SVIGHNESH/java-dictionary)
-- **Shipping Omarchy plugins** - QML widgets on the [plugin marketplace](https://omarchyplugins.com)
-- **Looking for a backend role** - somewhere what happens underneath matters
+## Get in touch
 
-## Connect
+I'm looking for a backend role.
+Reach me at [vighneshshukla00@gmail.com](mailto:vighneshshukla00@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/vighnesh0/).
 
-[![LinkedIn](https://img.shields.io/badge/-Vighnesh_Shukla-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vighnesh0/)
-[![Email](https://img.shields.io/badge/-vighneshshukla00@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:vighneshshukla00@gmail.com)
-[![TakeUForward](https://img.shields.io/badge/-TakeUForward-D71F26?style=flat-square&logo=leetcode&logoColor=white)](https://takeuforward.org/profile/SVIGHNESH)
-[![GitHub](https://img.shields.io/badge/-Follow-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/SVIGHNESH)
-
----
-
-> "Automate anything that can be automated. Then read the source of the thing you automated."
+[Portfolio ↗](https://portfolio.svighnesh.tech/) · [TakeUForward ↗](https://takeuforward.org/profile/SVIGHNESH)
