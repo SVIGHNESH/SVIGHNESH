@@ -18,6 +18,8 @@ jobs:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
         with:
           persist-credentials: false
+      # Create the directory as the runner before the container writes into it.
+      - run: mkdir -p dist
       - uses: Platane/snk@v3
         with:
           github_user_name: SVIGHNESH
