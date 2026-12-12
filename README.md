@@ -1,20 +1,66 @@
-<p align="center">
-  <a href="https://portfolio.svighnesh.tech/"><picture><source media="(max-width: 980px)" srcset="https://raw.githubusercontent.com/SVIGHNESH/SVIGHNESH/main/assets/skyline-small.webp"><img src="./assets/skyline.webp" width="100%" alt="Visit the portfolio of Vighnesh Shukla, a backend developer open to work"></picture></a>
-</p>
+# Vighnesh Shukla
 
-<p align="center">
-  <a href="https://portfolio.svighnesh.tech/vighnesh-shukla.pdf">Résumé</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/vighnesh0/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:vighneshshukla00@gmail.com">Email</a>
-</p>
+<img src="./assets/mark.svg" width="13" alt=""> Backend developer · [Open&nbsp;to&nbsp;work](#get-in-touch)
+
+I rebuild the tools I use from scratch.
+[Redis in Java](https://github.com/SVIGHNESH/jedis), [Git in Go](https://github.com/SVIGHNESH/KIT) and [Tetris&nbsp;in&nbsp;C++](https://github.com/SVIGHNESH/tetris).
+
+[**Portfolio**](https://portfolio.svighnesh.tech/) · [Résumé](https://portfolio.svighnesh.tech/vighnesh-shukla.pdf) · [LinkedIn](https://www.linkedin.com/in/vighnesh0/) · [Email](mailto:vighneshshukla00@gmail.com)
+
+<img src="./assets/dusk.svg" width="100%" alt="">
 
 ## Selected projects
 
-<p align="center">
-  <a href="https://github.com/SVIGHNESH/RedForge"><picture><source media="(max-width: 980px)" srcset="https://raw.githubusercontent.com/SVIGHNESH/SVIGHNESH/main/assets/redforge-small.webp"><img src="./assets/redforge.webp" width="31%" alt="RedForge, a Redis-compatible server written in Go"></picture></a>&nbsp;
-  <a href="https://github.com/SVIGHNESH/RealTimeChatApplication"><picture><source media="(max-width: 980px)" srcset="https://raw.githubusercontent.com/SVIGHNESH/SVIGHNESH/main/assets/sealed-small.webp"><img src="./assets/sealed.webp" width="31%" alt="Sealed, end-to-end encrypted chat with local message history"></picture></a>&nbsp;
-  <a href="https://github.com/SVIGHNESH/KIT"><picture><source media="(max-width: 980px)" srcset="https://raw.githubusercontent.com/SVIGHNESH/SVIGHNESH/main/assets/kit-small.webp"><img src="./assets/kit.webp" width="31%" alt="Kit, version control in Go with undo and redo"></picture></a>
-</p>
+<a href="https://github.com/SVIGHNESH/RedForge"><img src="./assets/redforge.png" align="right" width="25%" alt="Open RedForge repository"></a>
+
+### [RedForge ↗](https://github.com/SVIGHNESH/RedForge)
+
+A Redis-compatible server built with Go's standard library.
+One Linux thread handles every connection through `epoll`.
+
+`Go` `Linux` `RESP2`
+
+<details>
+<summary>How does recovery work?</summary>
+
+RedForge records writes in an append-only log with checksums.
+On startup, it loads a snapshot and replays the log to restore the data and expiration times.
+
+</details>
+
+<a href="https://github.com/SVIGHNESH/RealTimeChatApplication"><img src="./assets/sealed.png" align="right" width="25%" alt="Open Sealed repository"></a>
+
+### [Sealed ↗](https://github.com/SVIGHNESH/RealTimeChatApplication)
+
+End-to-end encrypted chat that keeps your message history in the browser.
+The relay only sees ciphertext.
+
+`TypeScript` `Web Crypto` `AES-GCM`
+
+<details>
+<summary>Where does the key come from?</summary>
+
+The browser derives the key from the part of the invite link after the `#`.
+Each device signs its messages, and the recipient verifies the signature before decrypting them.
+
+</details>
+
+<a href="https://github.com/SVIGHNESH/KIT"><img src="./assets/kit.png" align="right" width="25%" alt="Open Kit repository"></a>
+
+### [Kit ↗](https://github.com/SVIGHNESH/KIT)
+
+Version control in Go with built-in undo and redo.
+Kit commits changes directly from the working tree, skipping the staging area.
+
+`Go` `CLI` `Version control`
+
+<details>
+<summary>How does undo work?</summary>
+
+Kit stores immutable objects by content and records each history change in a journal.
+Undo steps backward through that journal, and redo steps forward.
+
+</details>
 
 <details>
 <summary><strong>More projects</strong></summary>
