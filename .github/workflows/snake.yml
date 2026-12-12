@@ -1,6 +1,4 @@
-# Renders the contribution graph as an animated snake SVG and publishes it
-# to the `output` branch. README.md embeds it from raw.githubusercontent.com,
-# so no third-party widget host sits between GitHub and the image.
+# The profile uses the skyline. Keep the standalone snake available for existing links.
 name: contribution snake
 
 on:
@@ -17,11 +15,17 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          persist-credentials: false
       - uses: Platane/snk@v3
         with:
           github_user_name: SVIGHNESH
           outputs: |
-            dist/github-snake.svg?palette=github-dark&color_dots=#161b22,#0e4429,#006d32,#26a641,#39d353&color_snake=#58a6ff
+            dist/github-snake.svg?palette=github-dark&color_dots=#202553,#7361ca,#a789fa,#e6a2ff,#ffbdcd&color_snake=#62e0ab
+
+      - name: Add the portfolio night sky
+        run: python3 .github/skyline.py
 
       - uses: crazy-max/ghaction-github-pages@v4
         with:
